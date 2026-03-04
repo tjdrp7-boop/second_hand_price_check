@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="아크리니아 | 3억원대 하이엔드 주방가구 쇼룸 방문 예약" />
+    <meta name="theme-color" content="#f6f3ee" />
+    <title>아크리니아 | 쇼룸 방문 예약</title>
+
+    <!-- ✅ Pretendard (Variable + dynamic subset) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css"
+      crossorigin
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="site-header" id="top">
+      <div class="nav-inner">
+        <a class="nav-left" href="#support">고객 서비스</a>
+
+        <!-- ✅ 상단 로고: 이미지로 교체 -->
+        <a class="nav-logo" href="#top" aria-label="아크리니아 홈">
+          <!-- 로고 파일을 /assets/logo.svg 로 넣어줘 (투명 PNG 추천) -->
+          <img
+            class="logo-img"
+            src="./assets/logo.svg"
+            alt="아크리니아"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';"
+          />
+          <!-- 로고 이미지 없을 때 임시 텍스트 fallback -->
+          <span class="logo-text logo-text--fallback" style="display:none">아크리니아</span>
+        </a>
+      </div>
+      <div class="hairline"></div>
+
+      
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-head">
+          <h1 class="hero-title">Arclinea in Cheongdam</h1>
+          <p class="hero-sub">
+            100년 헤리티지와 기술력이 집약된 아크리니아의 공간을 청담에서 만나보세요.
+          </p>
+        </div>
+
+        <!-- HERO MEDIA: 영상 가능 -->
+        <div class="hero-media" id="heroMedia">
+          <video
+            class="hero-video"
+            id="heroVideo"
+            muted
+            playsinline
+            loop
+            preload="metadata"
+            poster="./assets/hero.png"
+          >
+            <source src="./assets/hero.webm" type="video/webm" />
+            <source src="./assets/hero.mp4" type="video/mp4" />
+          </video>
+
+          <img class="hero-image" src="./assets/hero.png" alt="아크리니아 대표 이미지" loading="eager" />
+
+          <button class="media-ctrl" id="mediaCtrl" type="button" aria-label="영상 일시정지">
+            <span class="media-ctrl-dot" aria-hidden="true"></span>
+            <span class="media-ctrl-text" id="mediaCtrlText" aria-hidden="true">PAUSE</span>
+          </button>
+        </div>
+
+        <div class="hero-copy">
+          <p>
+            아크리니아는 단순한 ‘가구’가 아니라, 집의 중심을 설계하는 <b>하이엔드 주거 경험</b>입니다.
+          </p>
+          <p class="muted">
+            쇼룸 상담을 통해 공간 조건, 동선, 라이프스타일, 마감 소재, 빌트인 구성까지
+            프로젝트 단위로 제안드립니다.
+          </p>
+
+          <div class="hero-actions">
+          </div>
+        </div>
+      </section>
+
+      <!-- RESERVE (TALLY) -->
+      <section class="reserve" id="reserve">
+        <div class="section-head">
+          <h2 class="section-title">쇼룸 방문 예약</h2>
+          <p class="section-desc">
+            상담은 예약제로 운영됩니다. 아래 폼을 작성해주시면 확인 후 연락드립니다.
+          </p>
+        </div>
+
+        <div class="reserve-card">
+          <iframe
+  class="tally-iframe"
+  data-tally-src="https://tally.so/embed/J96abY?hideTitle=1&transparentBackground=1&dynamicHeight=1"
+  loading="lazy"
+  width="100%"
+  height="200"
+  title="아크리니아 쇼룸 방문 예약 폼"
+  frameborder="0"
+  marginheight="0"
+  marginwidth="0"
+  scrolling="no"></iframe>
+        </div>
+      </section>
+
+      <!-- STORY SPLITS -->
+      <section class="split-wrap" id="story">
+        <div class="split">
+          <div class="split-media">
+            <img src="./assets/story-1.png" alt="아크리니아 스토리 이미지 1" loading="lazy" />
+          </div>
+          <div class="split-text">
+            <div class="kicker">HERITAGE · 1925</div>
+            <h3 class="split-title">한 세기를 관통한 장인정신</h3>
+            <div class="copy-lines">
+  <p>
+    1925년 이탈리아에서 시작된 아크리니아는 100년의 시간 동안 주방을 ‘가구’가 아닌 거주를 위한 건축 시스템으로 설계해 왔습니다.
+  </p>
+  <p>
+    스테인리스 스틸부터 촉각적인 무늬목, 그리고 비앙코 카라라·칼라카타 등 희소성 높은 천연석까지
+  </p>
+    <p>
+      —소재의 수준이 곧 공간의 품격이 됩니다.
+  </p>
+  <p>
+    시간이 흘러도 변치 않는 구조와 물성으로, 주방을 집의 중심으로 격상시킵니다.
+  </p>
+</div>
+            <p class="muted">
+              최상급 소재와 건축적 구조가 만드는 ‘타임리스’ 헤리티지.
+            </p>
+          </div>
+        </div>
+
+        <div class="split split--reverse">
+          <div class="split-media">
+            <img src="./assets/story-2.png" alt="아크리니아 스토리 이미지 2" loading="lazy" />
+          </div>
+          <div class="split-text">
+            <div class="kicker">DESIGN DIRECTOR</div>
+            <h3 class="split-title">건축가가 완성한 절제의 미학</h3>
+            <div class="copy-lines">
+  <p>
+1987년부터 아크리니아의 아트 디렉터이자 유일한 디자이너로 이어져 온 안토니오 치테리오는, 주방을 집 안에서 가장 고도화된 건축적 단위로 정의합니다.
+  </p>
+  <p>
+    그의 ‘Professional for Domestic’ 철학은 프로의 성능과 주거의 미학을 한 공간에 결합하며, 보이지 않는 부분까지 설계된 디테일로 하이엔드의 기준을 새로 씁니다.
+  </p>
+  <p>
+    주방은 조리의 공간을 넘어, 거실과 자연스럽게 호흡하는 우아한 라이프스타일의 무대가 됩니다.
+  </p>
+</div>
+            <p class="muted">
+              최소한의 선으로 최대의 완성도를—치테리오의 ‘타임리스’ 디자인.
+            </p>
+          </div>
+        </div>
+
+        <div class="split">
+          <div class="split-media">
+            <img src="./assets/story-3.png" alt="아크리니아 스토리 이미지 3" loading="lazy" />
+          </div>
+          <div class="split-text">
+            <div class="kicker">INNOVATION · SYSTEM</div>
+            <h3 class="split-title">숨기고, 드러내고, 완성하는 기술</h3>
+            <div class="copy-lines">
+  <p>
+Modus Doors System은 수평 오픈 도어로 숨겨진 주방을 설계하고, 필요할 때는 작업대와 공간을 <B>조명까지 갖춘 ‘완전한 주방’</B>으로 즉시 전환합니다.
+  </p>
+  <p>
+    벽과 상부장 사이를 정교하게 연결하는 Mensolinea Shelf는 3000K LED, 전원, 레일형 액세서리를 한 줄에 통합해 동선을 더 효율적으로 만듭니다.
+  </p>
+  <p>
+    여기에 PVD 마감과 정밀 제조 기술이 더해져, 스크래치·부식·변색까지 견디는 하이엔드 퍼포먼스를 구현합니다.
+  </p>
+</div>
+            <p class="muted">
+              사용자 경험은 더 간결하게, 공간은 더 정돈되게.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section class="gallery" id="gallery">
+        <div class="section-head">
+          <h2 class="section-title">Arclinea in Korea</h2>
+          <p class="section-desc">공간에 스며든 아크리니아. 
+            한국 주거 환경 속에서 완성된 건축적 주방의 장면들.</p>
+        </div>
+
+        <div class="grid">
+          <figure class="grid-item">
+            <img src="./assets/gallery-1.png" alt="갤러리 이미지 1" loading="lazy" />
+          </figure>
+          <figure class="grid-item">
+            <img src="./assets/gallery-2.png" alt="갤러리 이미지 2" loading="lazy" />
+          </figure>
+          <figure class="grid-item">
+            <img src="./assets/gallery-3.png" alt="갤러리 이미지 3" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- SUPPORT -->
+      <section class="support" id="support">
+        <div class="section-head">
+          <h2 class="section-title">Private Showroom Consultation</h2>
+          <p class="section-desc">
+            아크리니아 청담 쇼룸 방문 안내
+          </p>
+        </div>
+
+        <div class="support-box">
+          <div class="support-row">
+            <div class="support-label">상담</div>
+            <div class="support-value">프라이빗 1:1 예약 상담</div>
+          </div>
+          <div class="support-row">
+            <div class="support-label">대표 상담 번호</div>
+            <div class="support-value">02-6335-6314</div>
+          </div>
+          <div class="support-row">
+            <div class="support-label">위치</div>
+            <div class="support-value">아크리니아 청담 쇼룸
+서울시 강남구 삼성로149길 5
+(주차 가능 · 예약 필수)</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BOTTOM IMAGE -->
+      <section class="bottom-media" id="bottom-media">
+        <div class="bottom-media-wrap">
+          <a class="bottom-media-link" href="./assets/location-3set.png" target="_blank" rel="noopener">
+            <img
+              class="bottom-media-img"
+              src="./assets/location-3set.png"
+              alt="쇼룸 안내 이미지"
+              loading="lazy"
+            />
+          </a>
+        </div>
+      </section>
+
+</main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="footer">
+      <div class="hairline"></div>
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">아크리니아</div>
+          <div class="footer-meta">
+
+            <button type="button" class="footer-link" data-modal="brand">브랜드 정보</button>
+            <span class="footer-sep">·</span>
+            <button type="button" class="footer-link" data-modal="business">사업자정보</button>
+            <span class="footer-sep">·</span>
+            <button type="button" class="footer-link" data-modal="privacy">개인정보처리방침</button>
+            <span class="footer-sep">·</span>
+            <button type="button" class="footer-link" data-modal="terms">이용약관</button>
+            <span class="footer-sep">·</span>
+            © <span id="year"></span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    
+    <!-- POLICY MODAL -->
+    <div class="modal" id="policyModal" aria-hidden="true">
+      <div class="modal-backdrop" data-modal-close></div>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="policyModalTitle">
+        <div class="modal-head">
+          <h3 class="modal-title" id="policyModalTitle"> </h3>
+          <button class="modal-close" type="button" data-modal-close aria-label="닫기">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7 4.3 4.3l6.3 6.3 6.3-6.3 1.4 1.4z"></path>
+            </svg>
+          </button>
+        </div>
+        <div class="modal-body" id="policyModalBody"></div>
+      </div>
+    </div>
+
+    <script src="./scripts.js"></script>
+  </body>
+</html>
